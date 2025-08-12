@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Project Level 5 - HTML Practice</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background-color: #f4f4f4;
+    }
+    table, th, td {
+      border: 1px solid black;
+      border-collapse: collapse;
+      padding: 8px;
+    }
+    table {
+      width: 100%;
+      margin-bottom: 20px;
+    }
+    form {
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Project Level 5 - HTML Practice</h1>
+
+  <!-- 1. Ordered and Unordered Lists -->
+  <h2>My Lists</h2>
+  <h3>Ordered List</h3>
+  <ol type="1">
+    <li>Wake up</li>
+    <li>Brush teeth</li>
+    <li>Code</li>
+  </ol>
+
+  <h3>Unordered List</h3>
+  <ul>
+    <li>HTML</li>
+    <li>CSS</li>
+    <li>JavaScript</li>
+  </ul>
+
+  <!-- 2. Table with headings, captions, and merged heading -->
+  <h2>Sample Table</h2>
+  <table>
+    <caption>Student Performance</caption>
+    <tr>
+      <th colspan="3">Semester Results</th>
+    </tr>
+    <tr>
+      <th>Name</th>
+      <th>Subject</th>
+      <th>Marks</th>
+    </tr>
+    <tr>
+      <td>Alice</td>
+      <td>Math</td>
+      <td>85</td>
+    </tr>
+    <tr>
+      <td>Bob</td>
+      <td>Science</td>
+      <td>90</td>
+    </tr>
+  </table>
+
+  <!-- 3. Contact Form -->
+  <h2>Contact Me</h2>
+  <form>
+    <label for="name">Full Name:</label><br/>
+    <input type="text" id="name" name="name" required><br/><br/>
+
+    <label for="email">Email:</label><br/>
+    <input type="email" id="email" name="email" required><br/><br/>
+
+    <label for="message">Message:</label><br/>
+    <textarea id="message" name="message" rows="4" required></textarea><br/><br/>
+
+    <button type="submit">Submit</button>
+  </form>
+
+  <!-- 4. iFrame with video -->
+  <h2>Watch This Video</h2>
+  <iframe width="560" height="315" 
+    src="https://www.youtube.com/embed/your_video_id_here" 
+    title="YouTube video player" frameborder="0" 
+    allowfullscreen>
+  </iframe>
+
+</body>
+</html>
